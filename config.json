@@ -1,0 +1,20 @@
+{
+  "employee_min": 10,
+  "employee_max": 200,
+  "employee_weight": 20,
+
+  "locations": ["London", "Remote", "Hybrid"],
+  "location_weight": 15,
+
+  "industries": ["SaaS", "Fintech", "eCommerce", "Marketplace", "PropTech"],
+  "industry_weight": 15,
+
+  "hiring_keywords": ["sales", "growth", "GTM", "account", "partnerships", "business development"],
+  "hiring_weight": 25,
+
+  "note_keywords": ["Series A", "Series B", "expanding", "new market", "scaling"],
+  "note_weight": 10,
+
+  "penalty_keywords": ["enterprise only", "no outbound"],
+  "penalty_weight": 20
+}

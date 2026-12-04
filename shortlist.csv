@@ -1,0 +1,9 @@
+﻿rank,company,score,reason,employees,location,industry,hiring_roles,notes
+1,Nomadly,85,"120 employees (target 10-200); Remote; Marketplace; hiring: account, partnerships; notes: expanding",120,Remote,Marketplace,account executive partnerships,expanding into Europe
+2,Stackform,85,"45 employees (target 10-200); London; SaaS; hiring: sales, growth; notes: series a",45,London,SaaS,sales manager growth lead,Series A recently closed
+3,Wavepay,85,"75 employees (target 10-200); London; Fintech; hiring: gtm, business development; notes: new market, scaling",75,London,Fintech,GTM lead business development,scaling fast new market
+4,Orbita,65,"London; SaaS; hiring: account, partnerships; notes: series b; data missing: employees missing",,London,SaaS,partnerships account,Series B announced
+5,Driftboard,60,30 employees (target 10-200); eCommerce; hiring: growth; data missing: location missing,30,,eCommerce,growth manager,
+6,Praxis Labs,60,15 employees (target 10-200); London; hiring: sales,15,London,EdTech,sales,
+7,Clearflow,20,SaaS; hiring: sales; flag: enterprise only (-20),300,Edinburgh,SaaS,sales director enterprise only,
+8,Buildright,-5,PropTech; flag: no outbound (-20),8,Manchester,PropTech,developer engineer,no outbound sales team
